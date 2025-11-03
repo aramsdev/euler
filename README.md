@@ -27,7 +27,7 @@ y_{n+1} = y_n + h \cdot f(t_n, y_n)\]
 En este caso, \( f(t, y) = t(1 - y) \).
 
 ## Uso del Código
-1. Ejecutar el script `separable_euler_example.py`.
+1. Ejecutar el script `euler.py`.
 2. Se generará un gráfico comparando la **solución exacta** y la **aproximación con Euler**.
 
 ## Observaciones
